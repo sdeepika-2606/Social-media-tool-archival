@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Evidence Archival Tool and SOP Formulation",
+  "description": "Standardized forensics environment and standard operating procedure formulator for social media proof harvesting, digital hash integrity checks, and chain of custody tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

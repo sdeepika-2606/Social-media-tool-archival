@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Overriding theme colors for High Density Theme */
+  --color-slate-950: #0A0B0E; /* Outer black background */
+  --color-slate-900: #0F1117; /* Panels and header background */
+  --color-slate-850: #1A1D24; /* Medium-dark card background */
+  --color-slate-800: #1F2937; /* Thin high contrast gray borders */
+  --color-slate-750: #2D3748;
+  --color-slate-700: #374151; /* Standard lighter borders */
+  
+  /* Redirecting layout accent colors (Indigo) to Crisp Emerald Highlights */
+  --color-indigo-50: #ECFDF5;
+  --color-indigo-100: #D1FAE5;
+  --color-indigo-200: #A7F3D0;
+  --color-indigo-300: #6EE7B7;
+  --color-indigo-350: #34D399;
+  --color-indigo-400: #34D399;
+  --color-indigo-500: #10B981;
+  --color-indigo-550: #10B981;
+  --color-indigo-600: #059669;
+  --color-indigo-650: #059669;
+  --color-indigo-700: #047857;
+  --color-indigo-750: #065f46;
+  --color-indigo-800: #065f46;
+  --color-indigo-900: #064e3b;
+  --color-indigo-950: rgba(16, 185, 129, 0.1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-slate-950);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Thin custom scrollbar styles for cryptographic consoles */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.2);
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.4);
+}
+
